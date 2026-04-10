@@ -1,1 +1,1 @@
-# designpattern
+# design-patterns
